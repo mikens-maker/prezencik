@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>prezencik</title>
+  <style>
+    html, body {
+        height: 100%;
+    }
+    body {
+      margin: 0;
+      font-family: "Nunito", sans-serif;
+      background: #845ef56e;
+      color: #4a2d6d;
+      text-align: center;
+      padding: 40px 0;
+      cursor: url("icons8-minecraft-axe-48.png"), auto;
+    }
+
+    div:hover {
+        cursor: url("icons8-minecraft-axe-48.png"), auto;
+    }
+
+    button:hover {
+        cursor: url("icons8-minecraft-axe-48.png"), auto;
+    }
+
+    h2 {
+      font-size: 4rem;
+      margin-bottom: 30px;
+      color: #7a3dd3;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .card {
+      perspective: 1000px;
+    }
+
+    .inner {
+      width: 100%;
+      height: 180px;
+      border-radius: 20px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.7s ease;
+      cursor: pointer;
+    }
+
+    .card:hover .inner {
+      transform: rotateY(180deg);
+    }
+
+    .front, .back {
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      backface-visibility: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      font-size: 1.1rem;
+    }
+
+    .front {
+      background: linear-gradient(145deg, #d9b3ff, #b079ff);
+      color: #fff;
+    }
+
+    .back {
+      background: #ffffff;
+      border: 2px solid #cda9ff;
+      transform: rotateY(180deg);
+      color: #5a3a8d;
+      font-weight: 600;
+    }
+
+    .link {
+      font-size: 50px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .link:hover {
+      background: linear-gradient(
+        90deg,
+      #ff00cc8e,
+      #7b00ff9b,
+      #f2eef1c2,
+      #00ffea7e
+      );
+      background-size: 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbowMove 2.4s linear infinite;
+    }
+
+    @keyframes rainbowMove {
+      0% { background-position: 0%; }
+      100% { background-position: 400%; }
+    }
+
+    .div {
+      height: 100px;
+      width: 20%;
+      background-color: green;
+      background: linear-gradient(90deg, #ff7af663, #7a5cff60);
+      border-radius: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #7552a571;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <h2>Coś dla ciebie kotku 💖</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">Jesteś najpiękniejsza, najsłodsza, najmądrzejsza i lwk szeksi😅</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">KOCHAM CIE NAJBARDZIEJ NA ŚWIECIE I TO SIE NIE ZMIENI PYSIA💖😍</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">pamiętaj, że ja ciebie bardziej kocham tak????😏🥰</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">wspomniałem, że jestes w uj szeksi?😅😅😈</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">ee no wspomniałem ale żebyś wiedziała tak</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">moja nasłodsza wikusia najpiękniejsza najcudowniejsza😘😘😘</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">chce sie cały czas przytulać i leżeć razem😋😋</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="inner">
+        <div class="front">✨</div>
+        <div class="back">bądź ze mną na zawsze pls🙏🙏</div>
+      </div>
+    </div>
+  </div>
+  <button id="themeToggle">🌙</button><br><br><br><br><br><br><br><br><br><br><br><br>
+  <div class="div">
+    <a href="https://maps.app.goo.gl/S2VNfKfjRTVWAayW8" target="_blank" rel="noopener noreferrer" class="link">KLIKNIJ SE MNIE</a>
+  </div>
+<script>
+const btn = document.getElementById('themeToggle');
+const body = document.body;
+
+
+btn.style.position = 'fixed';
+btn.style.top = '20px';
+btn.style.right = '20px';
+btn.style.padding = '10px 12px';
+btn.style.borderRadius = '50%';
+btn.style.background = 'white';
+btn.style.border = 'none';
+btn.style.cursor = 'pointer';
+btn.style.fontSize = '20px';
+btn.style.boxShadow = '0 2px 6px rgba(0,0,0,0.2)';
+
+
+const starsCSS = `
+body.dark-mode {
+background: radial-gradient(circle at top, #1a1a3a, #000);
+color: white;
+}
+body.dark-mode::before {
+content: '';
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: transparent;
+pointer-events: none;
+background-image: radial-gradient(2px 2px at 20% 30%, white 50%, transparent 50%),
+radial-gradient(2px 2px at 70% 80%, white 50%, transparent 50%),
+radial-gradient(2px 2px at 40% 60%, white 50%, transparent 50%),
+radial-gradient(1.5px 1.5px at 90% 20%, white 50%, transparent 50%),
+radial-gradient(2px 2px at 10% 80%, white 50%, transparent 50%);
+z-index: 1;
+}
+`;
+
+
+const styleTag = document.createElement('style');
+styleTag.innerHTML = starsCSS;
+document.head.appendChild(styleTag);
+
+
+btn.addEventListener('click', () => {
+body.classList.toggle('dark-mode');
+btn.textContent = body.classList.contains('dark-mode') ? '☀️' : '🌙';
+});
+</script>
+</body>
+</html>
